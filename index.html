@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F8C8DC">
+  <meta name="robots" content="noindex, nofollow">
+  <title>ذكرياتنا سوا 🤍</title>
+
+  <!-- الخطوط: بتتحمل في الخلفية عشان الموقع يفتح بسرعة -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" media="print" onload="this.media='all'"
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&family=Tajawal:wght@400;500;700&display=swap">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&family=Tajawal:wght@400;500;700&display=swap"></noscript>
+
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.reveal{opacity:1;transform:none} .gate{display:none} body.locked main,body.locked .fab{visibility:visible;opacity:1}</style></noscript>
+</head>
+<body class="locked">
+
+  <div class="bg" aria-hidden="true"></div>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <!-- ==========================================================
+       شاشة الباسورد (أول حاجة تظهر)
+       ========================================================== -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+
+    <!-- (0) الكلمة اللي فوق الباسورد -->
+    <h1 class="gate-title" id="gateTitle">هديتك يا بنوتي</h1>
+
+    <div class="gate-main">
+      <form class="gate-form" id="gateForm" autocomplete="off" novalidate>
+        <label class="sr-only" for="pass">كلمة السر</label>
+        <div class="field">
+          <svg class="field-heart" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21s-7.5-4.6-9.6-9.2C.8 8.3 2.7 4.5 6.4 4.5c2.1 0 3.8 1.2 5.6 3.3 1.8-2.1 3.5-3.3 5.6-3.3 3.7 0 5.6 3.8 4 7.3C19.5 16.4 12 21 12 21z" fill="currentColor"/>
+          </svg>
+          <input id="pass" name="pass" type="password" inputmode="numeric"
+                 autocomplete="off" autocapitalize="off" spellcheck="false"
+                 placeholder="كلمة السر" aria-describedby="passMsg">
+        </div>
+        <p class="gate-msg" id="passMsg" role="alert" aria-live="polite"></p>
+        <button class="gate-btn" type="submit">افتحي مفاجأتك</button>
+      </form>
+    </div>
+  </div>
+
+  <main id="app" inert>
+
+    <!-- ==========================================================
+         القسم 1: ذكرياتنا سوا (4 صور)
+         ========================================================== -->
+    <section class="memories" id="memories">
+
+      <!-- (1) عنوان القسم الأول -->
+      <h1 class="title">اجمل ذكرياتنا سوا</h1>
+
+      <div class="grid">
+
+        <!-- (2) الصورة الأولى: غيّري اسم/مكان الصورة في src، والجملة في figcaption -->
+        <figure class="mem" tabindex="0">
+          <div class="frame"><img src="images/photo1.jpg" width="800" height="1000" alt="ذكرى جميلة بينا" decoding="async" fetchpriority="high"></div>
+          <figcaption>اول خروجه واول بوكيه لاجمل ورجه🌸</figcaption>
+        </figure>
+
+        <!-- (3) الصورة الثانية -->
+        <figure class="mem" tabindex="0">
+          <div class="frame"><img src="images/photo2.jpg" width="800" height="1000" alt="ذكرى جميلة بينا" decoding="async" fetchpriority="high"></div>
+          <figcaption>معاكي أصعب الأيام بتبقى حلوة 🤍</figcaption>
+        </figure>
+
+        <!-- (4) الصورة الثالثة -->
+        <figure class="mem" tabindex="0">
+          <div class="frame"><img src="images/photo3.jpg" width="800" height="1000" alt="ذكرى جميلة بينا" decoding="async"></div>
+          <figcaption>فاكره اول شوكولاته جبتهالك يحة شوكولاته ✨</figcaption>
+        </figure>
+
+        <!-- (5) الصورة الرابعة -->
+        <figure class="mem" tabindex="0">
+          <div class="frame"><img src="images/photo4.jpg" width="800" height="1000" alt="ذكرى جميلة بينا" decoding="async"></div>
+          <figcaption>إنتي بيتي وأماني وكل دنيتي 💗</figcaption>
+        </figure>
+
+      </div>
+
+      <a class="down" href="#message" aria-label="كمّلي لتحت">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+
+    <!-- ==========================================================
+         القسم 2: الرسالة
+         ========================================================== -->
+    <section class="message" id="message">
+
+      <!-- (6) عنوان قسم الرسالة -->
+      <h2 class="title title-sm reveal">بحبك يا أجمل أقداري</h2>
+
+      <!-- (7) رسالة الهابي بيرثداي -->
+      <p class="hb reveal">كل سنة وانتي طيبة يا بنوتي</p>
+
+      <!-- (8) نص الرسالة (كما هو بالحرف، مقسّم فقرات فقط) -->
+      <article class="letter reveal">
+        <p>عشان دي عيد ميلادك ي اقرب حد ليا واخف ما ليا ع قلبي بير اسرارى حبيت اخليها زكره خالده ع قلبك تقدرى تخشي عليها ف اى وقت</p>
+        <p>كنت حابب اقولك انى بحبك اوي اوي وانك احلى واجمل ما رأت عيني دايما بكون مبهور بيكي وبجمالك وكل ما اشوفك بلاقيكي احلى واحلى من اخر مره وبلاقيني مبسوط اكتر واكتر عيوني بتلمع اول ما تلمح القمر الصغنون بتاعي</p>
+        <p>دايما معايا وف ضهرى وجنبي دايما بتحتويني وتحضنيني وتخففي عني</p>
+        <p>احلى واجمل زكريات عيشتها معاكى من اندومي ف الكليه ل ورك اسبيس ل كرييتف لمزاكره وزومات وسهر وتعب ووجودك جنبي صديقة الرحله</p>
+        <p>عرفتي تشاركيني ف كل تفصيله ف حياتى عرفتي تسرقي قلبي وعيني وتفكيري عرفتي تكوني حته مني وتبقي بنتي وحبيبتي وكل ما ليا عرفتي تخليني اشوفك احلى واجمل بنت ف الدنيا عرفتي تكوني امانى وملجئى</p>
+        <p class="wish">كل سنه وانتى اختى وصحبني وبنتي وحبيبتي</p>
+        <p class="wish">كل سنه وانتى سندى وضهررى وامانى وراحتى</p>
+        <p class="wish">كل سنه وانتى الى بتدلعيني وتبسطيني</p>
+        <p class="wish">كل سنه وانتى اقرب ليا من نفسه</p>
+        <p class="wish">كل سنه وانتى طيبه يست البنات</p>
+      </article>
+    </section>
+
+    <!-- ==========================================================
+         القسم 3: مقطع الأغنية (في الآخر)
+         ========================================================== -->
+    <section class="song reveal" id="songSection">
+      <div class="player">
+        <button class="play music-ctl" id="playBtn" type="button" aria-label="تشغيل الأغنية">
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.4" fill="currentColor"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.4" fill="currentColor"/></svg>
+        </button>
+
+        <div class="meta">
+          <!-- (9) اسم الأغنية اللي بيظهر في المشغّل -->
+          <div class="song-title">لحن من القلب ليكي 🎶</div>
+          <div class="bar" id="bar" role="slider" tabindex="0" aria-label="موضع التشغيل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+          <div class="time"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+        </div>
+
+        <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <p class="end-note">♥ ♥ ♥</p>
+    </section>
+
+  </main>
+
+  <!-- زر الموسيقى العايم + فقاعة التنبيه -->
+  <div class="bubble" id="bubble" hidden>اضغطي في أي مكان لتشغيل الأغنية 🎵</div>
+  <button class="fab music-ctl" id="fab" type="button" aria-pressed="false" aria-label="تشغيل الأغنية">
+    <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="currentColor"/><circle cx="16.5" cy="16" r="2.5" fill="currentColor"/></svg>
+    <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="currentColor"/><circle cx="16.5" cy="16" r="2.5" fill="currentColor"/><path d="M3 3l18 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+  </button>
+
+  <!-- (10) ملف الأغنية: استبدليه بأغنيتك بنفس الاسم music/song.mp3 -->
+  <audio id="song" src="music/song.mp3" loop preload="auto" playsinline></audio>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
